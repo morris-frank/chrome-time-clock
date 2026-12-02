@@ -1,4 +1,4 @@
-<img src="brand/icon/icon-chrome-time-clock-on-obsidian-1024.png" align="left" width="128" hspace="16" alt="chrome-time-clock icon">
+<img src="icons/icon.png" align="left" width="128" hspace="16" alt="chrome-time-clock icon">
 
 <h3>chrome-time-clock</h3>
 
